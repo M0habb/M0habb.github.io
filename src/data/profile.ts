@@ -51,6 +51,7 @@ export const CANDIDATE_PROFILE = {
   github: 'https://github.com/M0habb',
   cvUrl: '/Mohab-Mohamed.pdf',
   cvPreviewUrl: '/cv-preview.webp',
+  cvPreviewPages: ['/cv-preview.webp', '/cv-preview-2.webp'],
   cvFilename: 'Mohab-Mohamed.pdf',
   languages: [
     { name: 'Arabic', detail: 'Native' },

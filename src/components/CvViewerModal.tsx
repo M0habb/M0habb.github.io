@@ -125,7 +125,7 @@ export function CvViewerModal({ isOpen, onClose, returnFocusTo }: CvViewerModalP
                 {CANDIDATE_PROFILE.cvFilename}
               </h2>
               <p className="font-mono-telemetry text-[11px] text-muted">
-                Curriculum Vitae · 1 Page
+                Curriculum Vitae · {CANDIDATE_PROFILE.cvPreviewPages.length} Pages
               </p>
             </div>
           </div>
@@ -222,17 +222,20 @@ export function CvViewerModal({ isOpen, onClose, returnFocusTo }: CvViewerModalP
         >
           {mode === 'crisp' ? (
             <div
-              className={`mx-auto transition-[max-width] duration-200 ease-[var(--ease-out)] ${
+              className={`mx-auto space-y-4 transition-[max-width] duration-200 ease-[var(--ease-out)] sm:space-y-6 ${
                 zoomed ? 'w-[min(1180px,140%)] max-w-none' : 'w-full max-w-[780px]'
               }`}
             >
-              <img
-                src={CANDIDATE_PROFILE.cvPreviewUrl}
-                alt="Mohab Mohamed — Full-resolution 1-page Curriculum Vitae"
-                width={1700}
-                height={2200}
-                className="block h-auto w-full rounded-[10px] bg-white shadow-[0_24px_64px_-16px_rgba(0,0,0,0.85)] ring-1 ring-bone/12"
-              />
+              {CANDIDATE_PROFILE.cvPreviewPages.map((pageSrc, index) => (
+                <img
+                  key={pageSrc}
+                  src={pageSrc}
+                  alt={`Mohab Mohamed — Full-resolution Curriculum Vitae (Page ${index + 1} of ${CANDIDATE_PROFILE.cvPreviewPages.length})`}
+                  width={1700}
+                  height={2200}
+                  className="block h-auto w-full rounded-[10px] bg-white shadow-[0_24px_64px_-16px_rgba(0,0,0,0.85)] ring-1 ring-bone/12"
+                />
+              ))}
             </div>
           ) : (
             <div className="h-full min-h-[540px] w-full overflow-hidden rounded-[10px] border border-[var(--border-hairline)] bg-white">

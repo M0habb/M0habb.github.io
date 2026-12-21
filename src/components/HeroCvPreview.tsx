@@ -63,7 +63,7 @@ export function HeroCvPreview({ onOpenViewer }: HeroCvPreviewProps) {
           </div>
         </div>
 
-        {/* Crisp rendered single-page CV sheet */}
+        {/* Crisp rendered CV sheet (page 1 preview) */}
         <div className="bg-[#09090D] p-2.5">
           <button
             type="button"
@@ -73,7 +73,7 @@ export function HeroCvPreview({ onOpenViewer }: HeroCvPreviewProps) {
           >
             <img
               src={CANDIDATE_PROFILE.cvPreviewUrl}
-              alt="Mohab Mohamed — 1-page Curriculum Vitae"
+              alt="Mohab Mohamed — Curriculum Vitae (Page 1 of 2)"
               width={1700}
               height={2200}
               fetchPriority="high"
