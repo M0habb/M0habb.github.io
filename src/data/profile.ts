@@ -49,9 +49,9 @@ export const CANDIDATE_PROFILE = {
   email: 'mohab.abdullatif01@gmail.com',
   linkedin: 'https://linkedin.com/in/mohabb-mohamed',
   github: 'https://github.com/M0habb',
-  cvUrl: '/Mohab-Mohamed.pdf',
-  cvPreviewUrl: '/cv-preview.webp',
-  cvPreviewPages: ['/cv-preview.webp', '/cv-preview-2.webp'],
+  cvUrl: '/Mohab-Mohamed.pdf?v=20261221',
+  cvPreviewUrl: '/cv-preview.webp?v=20261221',
+  cvPreviewPages: ['/cv-preview.webp?v=20261221', '/cv-preview-2.webp?v=20261221'],
   cvFilename: 'Mohab-Mohamed.pdf',
   languages: [
     { name: 'Arabic', detail: 'Native' },
